@@ -79,6 +79,27 @@ At regular intervals, the team reflects on how to become more effective, then tu
 
 _Example:_ After a sprint review, the team agrees to improve code review turnaround time.
 
+# Paindlikud metoodikad vs Traditsioonilised metoodikad
 
+
+## Flexible Methodologies
+
+**Highly Adaptable:** These approaches thrive on change, enabling swift adjustments throughout the project lifecycle.
+
+**Active Customer Collaboration:** Ongoing engagement with the customer helps align development with real-time needs and expectations.
+
+**Incremental Progress:** Work is broken into short, manageable cycles that encourage regular feedback and continuous refinement.
+
+**Collaborative Teams:** Focus is placed on team autonomy and open communication, minimizing reliance on strict hierarchies.
+
+## Traditional Methodologies
+
+**Structured Workflow:** Follows a predefined, step-by-step process from planning to final delivery.
+
+**Limited Customer Input:** Client involvement is mostly confined to the early stages, making mid-course changes more challenging.
+
+**Sequential Execution:** Development unfolds in a straight line—plan, build, test, and deliver.
+
+**Top-Down Management:** Defined roles and a chain-of-command structure provide clarity but limit flexibility within teams.
 
 
