@@ -11,7 +11,7 @@ The Agile Manifesto was created in 2001 to provide developers with a more flexib
 
 The  highest priority is to satisfy the customer through the early and continuous delivery of valuable software, products or services.
 
-Example: A team releases a working prototype after two weeks to gather client feedback early.
+_Example:_ A team releases a working prototype after two weeks to gather client feedback early.
 
 **2. Welcoming changes even in the late development phase**
 
