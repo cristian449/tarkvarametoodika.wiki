@@ -17,67 +17,67 @@ _Example:_ A team releases a working prototype after two weeks to gather client 
 
 Welcome changing requirements, even in late stage development. Agile processes harness change for the customer’s competitive advantage and as its name implies it is agile, as it is able to make changes whenever needed.
 
-Example: Mid-project, a client asks for a new feature. The team adjusts the backlog to include it in the next sprint.
+_Example:_ Mid-project, a client asks for a new feature. The team adjusts the backlog to include it in the next sprint.
 
 **3. Frequent delivery of value**
 
 Deliver working software, services and or products frequently, from a couple of weeks to a couple of months, with a preference to the shorter timescale however it is dependent on the customer.
 
-Example: The dev team pushes a new update every two weeks with incremental improvements.
+_Example:_ The dev team pushes a new update every two weeks with incremental improvements.
 
 **4. Developing projects across teams**
 
 Business people and developers must work together daily as teams throughout the project to ensure the product, service or software meets the given demands.
 
-Example: A product owner joins daily stand-ups to answer questions and clarify priorities.
+_Example:_ A product owner joins daily stand-ups to answer questions and clarify priorities.
 
 **5. Build projects around motivated people**
 
 Build projects around motivated individuals. Give them the environment and support they need, and trust them to get the job done.
 
-Example: The team lets developers choose their tasks based on strengths and interest, boosting morale.
+_Example:_ The team lets developers choose their tasks based on strengths and interest, boosting morale.
 
 **6. The most effective communication is face-to-face**
 
 The most efficient and effective method of conveying information to and within a development team is a face-to-face conversation.
 
-Example: Instead of lengthy emails, a designer and developer hash out UI changes in a quick video call.
+_Example:_ Instead of lengthy emails, a designer and developer hash out UI changes in a quick video call.
 
 **7. Working software is the measure of success**
 
 Working software is the primary measure of progress.
 
-Example: Rather than tracking hours logged, the team demos functional features at the end of each sprint.
+_Example:_ Rather than tracking hours logged, the team demos functional features at the end of each sprint.
 
 **8. Sustainable work pace**
 
 Agile processes promote sustainable development. The sponsors, developers, and users should be able to maintain a constant pace indefinitely. However the pace must not be exhausting as that will lead to erros and lower team productivity as a whole
 
-Example: The team sticks to 40-hour weeks to avoid burnout and maintain long-term productivity.
+_Example:_ The team sticks to 40-hour weeks to avoid burnout and maintain long-term productivity.
 
 **9. Continuous attention to technical quality and good design**
 
 Continuous attention to technical excellence and good design enhances agility.
 
-Example: Developers refactor old code during each sprint to keep the codebase clean and efficient.
+_Example:_ Developers refactor old code during each sprint to keep the codebase clean and efficient.
 
 **10. Simplicity is important**
 
 Simplicity–the art of maximizing the amount of work not done–is essential.
 
-Example: Instead of adding a complex admin panel, the team uses a simple config file for now.
+_Example:_ Instead of adding a complex admin panel, the team uses a simple config file for now.
 
 **11. Self-Managing Teams Create the Most Value**
 
 The best architectures, requirements, and designs emerge from self-organizing teams.
 
-Example: The team decides on the tech stack and architecture without top-down direction.
+_Example:_ The team decides on the tech stack and architecture without top-down direction.
 
 **12. Continuous Reflection and Adaptation**
 
 At regular intervals, the team reflects on how to become more effective, then tunes and adjusts its behavior accordingly.
 
-Example: After a sprint review, the team agrees to improve code review turnaround time.
+_Example:_ After a sprint review, the team agrees to improve code review turnaround time.
 
 
 
