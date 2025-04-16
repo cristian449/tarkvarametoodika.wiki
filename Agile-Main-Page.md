@@ -79,7 +79,7 @@ At regular intervals, the team reflects on how to become more effective, then tu
 
 _Example:_ After a sprint review, the team agrees to improve code review turnaround time.
 
-# Paindlikud metoodikad vs Traditsioonilised metoodikad
+# Flexible Methodologies vs Traditional Methodologies
 
 
 ## Flexible Methodologies
