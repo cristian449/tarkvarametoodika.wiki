@@ -43,7 +43,7 @@ Agile processes promote sustainable development. The sponsors, developers, and u
 
 Continuous attention to technical excellence and good design enhances agility.
 
-**10. Simplicity is important **
+**10. Simplicity is important**
 
 Simplicity–the art of maximizing the amount of work not done–is essential.
 
