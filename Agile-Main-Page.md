@@ -23,35 +23,35 @@ Deliver working software, services and or products frequently, from a couple of 
 
 Business people and developers must work together daily as teams throughout the project to ensure the product, service or software meets the given demands.
 
-5. Build projects around motivated people
+**5. Build projects around motivated people**
 
 Build projects around motivated individuals. Give them the environment and support they need, and trust them to get the job done.
 
-6. The most effective communication is face-to-face
+**6. The most effective communication is face-to-face**
 
 The most efficient and effective method of conveying information to and within a development team is a face-to-face conversation.
 
-7. Working software is the measure of success
+**7. Working software is the measure of success**
 
 Working software is the primary measure of progress.
 
-8. Sustainable work pace
+**8. Sustainable work pace**
 
 Agile processes promote sustainable development. The sponsors, developers, and users should be able to maintain a constant pace indefinitely. However the pace must not be exhausting as that will lead to erros and lower team productivity as a whole
 
-9. Continuous attention to technical quality and good design
+**9. Continuous attention to technical quality and good design**
 
 Continuous attention to technical excellence and good design enhances agility.
 
-10. Simplicity is important 
+**10. Simplicity is important **
 
 Simplicity–the art of maximizing the amount of work not done–is essential.
 
-11. Self-Managing Teams Create the Most Value
+**11. Self-Managing Teams Create the Most Value**
 
 The best architectures, requirements, and designs emerge from self-organizing teams.
 
-12. Continuous Reflection and Adaptation
+**12. Continuous Reflection and Adaptation**
 
 At regular intervals, the team reflects on how to become more effective, then tunes and adjusts its behavior accordingly.
 
