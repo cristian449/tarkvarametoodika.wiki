@@ -7,19 +7,19 @@ The Agile Manifesto was created in 2001 to provide developers with a more flexib
 
 ![12 principles picture](https://www.designveloper.com/wp-content/uploads/2023/05/12-agile-principles-image.png)
 
-1. Customer Satisfaction through Early and Continuous Delivery
+**1. Customer Satisfaction through Early and Continuous Delivery**
 
 The  highest priority is to satisfy the customer through the early and continuous delivery of valuable software, products or services.
 
-2. Welcoming changes even in the late development phase
+**2. Welcoming changes even in the late development phase**
 
 Welcome changing requirements, even in late stage development. Agile processes harness change for the customer’s competitive advantage and as its name implies it is agile, as it is able to make changes whenever needed.
 
-3. Frequent delivery of value
+**3. Frequent delivery of value**
 
 Deliver working software, services and or products frequently, from a couple of weeks to a couple of months, with a preference to the shorter timescale however it is dependent on the customer.
 
-4. Developing projects across teams
+**4. Developing projects across teams**
 
 Business people and developers must work together daily as teams throughout the project to ensure the product, service or software meets the given demands.
 
