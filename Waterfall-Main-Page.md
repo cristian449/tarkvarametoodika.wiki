@@ -19,7 +19,7 @@ The goal of the analysis part is to remove incompleteness and inconsistencies.
  These analyzed requirements are documented in a software requirement specification (SRS) document. SRS document serves as a contract between the development team and customers. Any future dispute between the customers and the developers can be settled by examining the SRS document.
  
 ### 2. Design
-The goal of this Software Design Phase is to convert the requirements acquired in the SRS into a format that can be coded in a programming language. It includes high-level and detailed design as well as the overall software architecture. A [Software Design Document ](https://www.geeksforgeeks.org/design-documentation-in-software-engineering/)is used to document all of this effort (SDD).
+The goal of this Software Design Phase is to convert the requirements acquired in the SRS into a format that can be coded in a programming language. It includes high-level and detailed design as well as the overall software architecture. A Software Design Document is used to document all of this effort (SDD).
 
 High-Level Design (HLD): This phase focuses on outlining the broad structure of the system. It highlights the key components and how they interact with each other, giving a clear overview of the system’s architecture.
 Low-Level Design (LLD): Once the high-level design is in place, this phase zooms into the details. It breaks down each component into smaller parts and provides specifics about how each part will function, guiding the actual coding process.
@@ -35,6 +35,9 @@ Unit tests are often performed during this phase to make sure that each componen
 # Features of Waterfall Model
 
 Sequential Approach: The waterfall model involves a sequential approach to software development, where each phase of the project is completed before moving on to the next one.
+
 Document-Driven: The waterfall model depended on documentation to ensure that the project is well-defined and the project team is working towards a clear set of goals.
+
 Quality Control: The waterfall model places a high emphasis on quality control and testing at each phase of the project, to ensure that the final product meets the requirements and expectations of the stakeholders.
+
 Rigorous Planning: The waterfall model involves a careful planning process, where the project scope, timelines, and deliverables are carefully defined and monitored throughout the project lifecycle.
