@@ -30,3 +30,11 @@ In the Development Phase software design is translated into source code using an
 In this phase, developers begin writing the actual source code based on the designs created earlier.
 The goal is to transform the design into working code using the most suitable programming languages.
 Unit tests are often performed during this phase to make sure that each component functions correctly on its own.
+
+
+#Features of Waterfall Model
+
+Sequential Approach: The waterfall model involves a sequential approach to software development, where each phase of the project is completed before moving on to the next one.
+Document-Driven: The waterfall model depended on documentation to ensure that the project is well-defined and the project team is working towards a clear set of goals.
+Quality Control: The waterfall model places a high emphasis on quality control and testing at each phase of the project, to ensure that the final product meets the requirements and expectations of the stakeholders.
+Rigorous Planning: The waterfall model involves a careful planning process, where the project scope, timelines, and deliverables are carefully defined and monitored throughout the project lifecycle.
