@@ -32,7 +32,7 @@ The goal is to transform the design into working code using the most suitable pr
 Unit tests are often performed during this phase to make sure that each component functions correctly on its own.
 
 
-#Features of Waterfall Model
+# Features of Waterfall Model
 
 Sequential Approach: The waterfall model involves a sequential approach to software development, where each phase of the project is completed before moving on to the next one.
 Document-Driven: The waterfall model depended on documentation to ensure that the project is well-defined and the project team is working towards a clear set of goals.
