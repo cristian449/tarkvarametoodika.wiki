@@ -1,5 +1,5 @@
 # What is Waterfall?
-The waterfall model is a Software Development Model used in the context of large, complex projects, typically in the field of information technology. It is characterized by a structured, sequential approach to [Project Management](https://www.geeksforgeeks.org/software-engineering-software-project-management-plan-spmp/) and [Software Development](https://www.geeksforgeeks.org/software-development/).
+The waterfall model is a Software Development Model used in the context of large, complex projects, typically in the field of information technology. It is characterized by a structured, sequential approach to Project Management and Software Development.
 
 The Waterfall Model is useful in situations where the project requirements are well-defined and the project goals are clear. It is often used for large-scale projects with long timelines, where there is little room for error and the project stakeholders need to have a high level of confidence in the outcome.
 
