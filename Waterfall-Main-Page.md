@@ -3,6 +3,7 @@ The waterfall model is a Software Development Model used in the context of large
 
 The Waterfall Model is useful in situations where the project requirements are well-defined and the project goals are clear. It is often used for large-scale projects with long timelines, where there is little room for error and the project stakeholders need to have a high level of confidence in the outcome.
 
+![Waterfall](https://media.geeksforgeeks.org/wp-content/uploads/20240312115941/waterfall-model.gif)
 
 ## Phases of Waterfall
 Classical Waterfall Model divides the life cycle into a set of phases. The development process can be considered as a sequential flow in the waterfall. The different sequential phases of the classical waterfall model are follow:
