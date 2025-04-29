@@ -3,6 +3,8 @@ Scrum is an agile project management framework designed to help teams organize a
 
 While Scrum is most commonly used in software development, its core principles can be applied to any form of teamwork. Its widespread popularity stems from its flexibility—it enables teams to streamline their workflow through clearly defined meetings, tools, and roles, all working together to ensure efficiency and productivity.
 
+![SCRUM](https://media.geeksforgeeks.org/wp-content/uploads/20231213170651/Scrum-Process.jpg)
+
 ## 1. Sprint
 A Sprint is a time-boxed period—typically lasting between one to four weeks—during which a Scrum team focuses on completing a defined set of work. Each sprint concludes with a review and retrospective, allowing the team to reflect on their process and adapt as needed.
 
