@@ -36,6 +36,8 @@ Leans principle allows managers to break an issue into small constituent parts t
 
 # Benefits and Limitations of Lean
 
+## Limitations
+
 **1. Cultural Resistance:**
 Implementing LSD requires a significant cultural shift and if there is resistance to change from team members and management then it can hinder its adoption and effectiveness.
 
@@ -51,4 +53,23 @@ Difficulty in Measuring Waste: In LSD, determining waste is subjective and chall
 
 **4. Resource Intensive:**
 Implementing LSD requires an initial investment in training, tools, and process redesign. This can be significant.
+
+## Benefits
+
+**1. Collaboration.**
+Lean principles amplify learning and respect to encourage collaboration and knowledge sharing and avoid bottlenecks. Teams are empowered to make their own decisions and work together in the decision-making process.
+
+**2. Continuous improvement.**
+Lean includes what many call the modern software development process. The workflow incorporates constant communication with customers and steady feedback.
+
+
+**3. Efficiency.**
+Demand for software is exploding, and companies cannot deliver apps fast enough. The Lean approach eliminates waste and delivers software fast, making development organizations more efficient and cutting cost.
+
+
+**4. Flexibility.**
+The Lean methodology incorporates flexibility, while still prioritizing speed in the software development lifecycle. It leaves room for change and lets developers alter products based on continuous feedback
+
+**5. Quality.**
+Lean's efficiency, continuous improvement, flexibility and collaboration results in an overall improvement in product quality and an increase in customer satisfaction.
 
