@@ -7,9 +7,6 @@ DSDM is an iterative Agile product development framework. It aims to work effici
 
 The focus of DSDM is to help professionals work more effectively as a cohesive team, striving to achieve a common goal. It encourages teams to move progressively from one stage of development to the next once each stage provides enough value. It's also vendor, meaning any technical environment or business can use it without access to any specific techniques and tools.
 
-## Life Cycle
-![Life Cycle](https://media.geeksforgeeks.org/wp-content/uploads/20190525143622/24-1.jpg)
-
 
 # The 8 core principles of DSDM
 
@@ -36,6 +33,27 @@ DSDM teams can use a variety of tools to provide written, verbal and visual upda
 
 **8. Demonstrate control.**
 A team leader or project manager practices transparency to make all team members aware of changes, plans, progress, updates and goals.
+
+
+# DSDM life cycle 5 phases
+![Li](https://media.geeksforgeeks.org/wp-content/uploads/20190525143622/24-1.jpg)
+
+**1. Feasibility**
+Review the project's goals, budget, timeline, and technology to determine if it's achievable. If not, revise the plan to match your team's capabilities.
+
+**2. Business Study**
+Assess if the project aligns with business objectives, outperforms competitors, and meets user needs. Refine the plan with strategic details.
+
+**3. Functional Model Iteration**
+Create and test a prototype to ensure it meets requirements. Repeat until it functions effectively as a foundation for the final product.
+
+**4. Design and Build**
+Refine and optimize the prototype, adding necessary components. Thoroughly test to ensure functionality and user-friendliness.
+
+**5. Implementation**
+Deploy the project, gather user feedback, and determine if it’s complete or needs adjustments. Revisit earlier phases if needed.
+
+
 
 
 # Advantages and Disadvantages of DSDM
