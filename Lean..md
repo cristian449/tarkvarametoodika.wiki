@@ -32,15 +32,17 @@ Leans principle allows managers to break an issue into small constituent parts t
 # Benefits and Limitations of Lean
 
 **1. Cultural Resistance:**
-
 Implementing LSD requires a significant cultural shift and if there is resistance to change from team members and management then it can hinder its adoption and effectiveness.
+
+
 **2. Learning Curve:**
-
 There is a steep learning curve associated with understanding and applying lean principles and practices effectively.
-**3. Requires Strong Leadership:**
 
+
+**3. Requires Strong Leadership:**
 Successful implementation of LSD requires strong and committed leadership to guide the transition.
 Difficulty in Measuring Waste: In LSD, determining waste is subjective and challenging. It requires a deep understanding of processes and value streams.
+
 
 **4. Resource Intensive:**
 Implementing LSD requires an initial investment in training, tools, and process redesign. This can be significant.
