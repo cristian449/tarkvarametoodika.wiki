@@ -4,6 +4,7 @@ DSDM is an Agile method that focuses on the full project lifecycle. DSDM’s suc
 DSDM is an iterative Agile product development framework. It aims to work efficiently, delineate stages of the development life cycle and provide tangible benefits to all parties involved with a project. This method works throughout the entire project life cycle, offering guidance about the best practices for delivering products on time and within budget. It also seeks to demonstrate scalability and to address the needs of all project sizes and for any industry or business sector.
 
 **Focus**
+
 The focus of DSDM is to help professionals work more effectively as a cohesive team, striving to achieve a common goal. It encourages teams to move progressively from one stage of development to the next once each stage provides enough value. It's also vendor, meaning any technical environment or business can use it without access to any specific techniques and tools.
 
 ## Life Cycle
