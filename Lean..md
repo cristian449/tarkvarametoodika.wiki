@@ -8,7 +8,7 @@ Delay Decisions: Delay decisions until they can be made based on facts.
 
 # The 7 principles of Lean Software development
 
-![Lean](https://acodez.in/wp-content/uploads/2022/07/LSD-Principles-768x442.jpg)
+![Lean](https://acodez.in/wp-content/uploads/2022/07/LSD-Principles-268x442.jpg)
 
 **1. Elimenating the waste**
 
