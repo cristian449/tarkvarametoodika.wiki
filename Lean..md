@@ -1,5 +1,5 @@
 # What is Lean(LSD)?
-Lean or Lean Software development us an agile framework used to streamline and optimize the software development process. It may also be referred to as the Minimum Viable Product (MVP) strategy as these ways of thinking are very similar since both intend to speed up development by focusing on new deliverables. The approach is derived from lean manufacturing principles aimed at optimizing efficiency and minimizing waste in the software development process.
+Lean or Lean Software development (LSD) is an agile framework used to streamline and optimize the software development process. It may also be referred to as the Minimum Viable Product (MVP) strategy as these ways of thinking are very similar since both intend to speed up development by focusing on new deliverables. The approach is derived from lean manufacturing principles aimed at optimizing efficiency and minimizing waste in the software development process.
 
 Prevent Defects: It integrates quality assurance throughout the development process to prevent defects.
 
@@ -76,3 +76,46 @@ The Lean methodology incorporates flexibility, while still prioritizing speed in
 **5. Quality.**
 Lean's efficiency, continuous improvement, flexibility and collaboration results in an overall improvement in product quality and an increase in customer satisfaction.
 
+# LSD vs Agile
+
+**1. Focus:**
+
+Agile:
+Agile's main focus is on customer collaboration and iterative delivery.
+
+
+LSD:
+LSD's focus is on waste elimination and value optimization.
+
+**2. Processes and Practicies:**
+
+Agile:
+Scrum, Extreme Programming (XP), Iterative Development.
+
+LSD:
+Kanban, Value Stream Mapping, Continuous Improvement (Kaizen).
+
+**3. Decision Making:**
+
+Agile:
+Flexible and adaptive to changes as they arise.
+
+LSD:
+Delays decisions until necessary and are based on facts.
+
+**4. iteration and feedbacK:**
+
+Agile:
+It involves frequent reassessment and adaptation in short cycles.
+
+LSD:
+It involves continuous improvement through regular feedback.
+
+
+**5. Customer involvement:**
+
+Agile:
+It involves continuous collaboration and feedback from customers.
+
+LSD:
+It involves understanding and delivering customer value continuously.
