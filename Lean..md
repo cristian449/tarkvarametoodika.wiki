@@ -11,6 +11,9 @@ Delay Decisions: Delay decisions until they can be made based on facts.
 ![Lean](https://acodez.in/wp-content/uploads/2022/07/LSD-Principles-768x442.jpg)
 
 **1. Elimenating the waste**
+
+![Waste](https://acodez.in/wp-content/uploads/2022/07/Wastes-of-Software-Development-768x442.jpg)
+
 To identify and eliminate wastes unnecessary code, quality issues and such, regular meetings are held by Project Managers. This allows team members to point out faults and suggest changes in the next turn elimenating waste when developing.
 
 **2. Fast Delivery**
