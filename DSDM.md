@@ -1,4 +1,4 @@
-# What is DSDM?
+# What is Dynamic Systems Development Method (DSDM)?
 DSDM is an Agile method that focuses on the full project lifecycle. DSDM’s success is due to the philosophy “that any project must be aligned to clearly defined strategic goals and focus upon early delivery of real benefits to the business.” Supporting this philosophy with the eight principles allows teams to maintain focus and achieve project goals.
 
 DSDM is an iterative Agile product development framework. It aims to work efficiently, delineate stages of the development life cycle and provide tangible benefits to all parties involved with a project. This method works throughout the entire project life cycle, offering guidance about the best practices for delivering products on time and within budget. It also seeks to demonstrate scalability and to address the needs of all project sizes and for any industry or business sector.
