@@ -1,0 +1,30 @@
+# What is Lean(LSD)?
+Lean or Lean Software development us an agile framework used to streamline and optimize the software development process. It may also be referred to as the Minimum Viable Product (MVP) strategy as these ways of thinking are very similar since both intend to speed up development by focusing on new deliverables. The approach is derived from lean manufacturing principles aimed at optimizing efficiency and minimizing waste in the software development process.
+
+Prevent Defects: It integrates quality assurance throughout the development process to prevent defects.
+Eliminate Waste: It focuses on activities that add value to the customer and eliminates those activities that do not add value.
+Fast Delivery: Reduces cycle time to deliver software quickly and respond to feedback and changing requirements rapidly.
+Delay Decisions: Delay decisions until they can be made based on facts.
+
+# The 7 principles of Lean Software development
+
+**1. Elimenating the waste**
+To identify and eliminate wastes unnecessary code, quality issues and such, regular meetings are held by Project Managers. This allows team members to point out faults and suggest changes in the next turn elimenating waste when developing.
+
+**2. Fast Delivery**
+It has been found that engineers spend too much time on building complex systems with unwanted features. So they came up with an MVP strategy which resulted in building products quickly that included a little functionality and launching the product to market and seeing the reaction and getting feedback from customer to better enchance the future developed product.
+
+**3. Amplify Learning**
+Learning is improved through constant code reviewing and meetings that are cross team applicable. It is also ensured that particular knowledge isn’t accumulated by one engineer who’s writing a particular piece of code so paired programming is used.
+
+**4. Builds Quality**
+Seeing as LSD is all about preventing waste and keeping an eye on not sacrificing quality. Developers often apply test driven programming to examine the code before it is written, so test are made first and then the code is made to ensure quality and that the code doesn't have any errors, quality is also gotten from constant feedback from managers and such.
+
+**5. Respect Teamwork**
+Since LSD focuses on empowering team members, rather than controlling them. Setting up a collaborative atmosphere, keeping perfect balance when there are short deadlines and immense workload.
+
+**6. Delay the Commitment**
+In more traditional project management often happens when you make your application and it turns out to be completely unfit for the market. LSD method recognizes this threat and makes room for improvement by postponing irreversible decisions until all experiment is done. 
+
+**7. Optimizing the Whole System**
+Leans principle allows managers to break an issue into small constituent parts to optimize the team’s workflow giving shared responsibility and a sense of teamwork
