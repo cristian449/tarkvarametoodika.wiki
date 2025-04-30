@@ -42,35 +42,27 @@ A team leader or project manager practices transparency to make all team members
 
 ## Advantages
 Boosts collaboration: 
-
 DSDM improves communication across teams, keeping everyone aligned and reducing confusion.
 
 Enables fast delivery: 
-
 It supports rapid releases, helping teams stay efficient and meet deadlines.
 
 Encourages feedback: 
-
 Regular input from stakeholders helps teams adapt and improve continuously.
 
 Improves organization: 
-
 DSDM offers tools to manage development effectively and stay on track.
 
 Clarifies expectations:
-
 Clear guidelines help teams meet deadlines, budgets, and management goals.
 
 ## Disadvantages
 
 Costly but efficient:
-
 DSDM can be expensive to implement but may reduce long-term costs by boosting team efficiency and speeding up product delivery.
 
 Limits creativity:
-
 Its fast-paced nature may restrict risk-taking, though iterative development allows room for later creative input.
 
 Needs structure:
-
 Success with DSDM depends on strong team structure, capable leadership, and management support—prepare your team accordingly before adoption.
