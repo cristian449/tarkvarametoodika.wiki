@@ -9,3 +9,29 @@ The focus of DSDM is to help professionals work more effectively as a cohesive t
 
 ## Life Cycle
 ![Life Cycle](https://media.geeksforgeeks.org/wp-content/uploads/20190525143622/24-1.jpg)
+
+
+# The 8 core principles of DSDM
+
+**1. Focus on the business need.**
+
+
+**2. Deliver on time.**
+
+
+**3. Collaborate.**
+
+
+**4. Maintain high quality.**
+
+
+**5. Build incrementally from firm foundations.**
+
+
+**6. Develop iteratively.**
+
+
+**7. Communicate continuously and clearly.** 
+
+
+**8. Demonstrate control.**
