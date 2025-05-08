@@ -55,4 +55,18 @@ Step 4. End goals or Motivations
 The next step in the process is to add information about the user's end goals. The end goal is a motivating factor that inspires action and focuses on what the users want or need to accomplish when using your product. 
 
 Step 5. Pain Points
-The last step in building Personas is to identify and note down the Pain Points of the Persona.
+
+The last step in building Personas is to identify and note down the Pain Points of the Persona.Õ
+
+
+# How to use Personas
+
+**Personas are a mostly used as a starting point in ideation process.**
+
+**It can be used for proving context for user stories.**
+
+**Personas are also used to design storyboards.**
+
+**Personas are used for empathizing with the user in design thinking process.**
+
+**Personas are used as characters for usability reviews as well.**
