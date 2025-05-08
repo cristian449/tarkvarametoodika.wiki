@@ -3,6 +3,8 @@ In software development and product management, a user story is an informal, nat
 
 User stories are a type of boundary object. They facilitate sensemaking and communication; and may help software teams document their understanding of the system and its context.
 
+![](https://www.productplan.com/uploads/2019/01/user-story-1024x536.png)
+
 # User Story Characteristics
 User-centric: User stories focus on the needs of the user and what they want to achieve with the software.
 
