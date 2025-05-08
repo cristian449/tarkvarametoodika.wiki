@@ -8,7 +8,8 @@ Developer personas are semi-fictitious representations of real-life product user
 # The 6 benefits of persona
 1. User-Centric Design  
 
-**Personas represent fictional characters that embody the characteristics of real users. By creating personas, developers gain a deep understanding of the target audience’s needs, behaviors, and preferences.**
+ Personas represent fictional characters that embody the characteristics of real users. By creating personas, developers gain a deep understanding of the 
+ target audience’s needs, behaviors, and preferences.
 
 2. Enhanced User Experience  
 
