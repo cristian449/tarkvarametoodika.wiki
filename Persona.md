@@ -70,3 +70,6 @@ The last step in building Personas is to identify and note down the Pain Points 
 **Personas are used for empathizing with the user in design thinking process.**
 
 **Personas are used as characters for usability reviews as well.**
+
+# An example of a Persona
+![](https://miro.medium.com/v2/resize:fit:1400/1*OCcfT6pAuuI1hMnCS6cdpg.png)
