@@ -13,3 +13,34 @@ Create detailed checklists for your team.
 
 **Check your DoD against the project goals, requirements and values.**
 DoD always has to be in line with your client’s needs, which is why it needs to be verified. This way, you can be sure that you will deliver to your client’s expectations, which is the most important criteria for success.
+
+![](https://www.future-processing.com/blog/wp-content/uploads/2024/08/how-to-define-definition-of-done-dod-1024x315.webp)
+
+# Who is responsible for creating the Definition of Done?
+![](https://www.future-processing.com/blog/wp-content/uploads/2024/08/agile-development-methodology.webp)
+The creation of the Definition of Done (DoD) is typically a collaborative effort involving multiple stakeholders, but the primary responsibility often lies with the development team and the Scrum Master in Agile environments.
+
+# The areas that need to be covered in a Definition of Done?
+Area: Development
+
+**Is the code enough or do we need to write the tests as well?**
+**What kind of tests do we need to write?**
+**Do we need to test everything or just a few selected areas of development?**
+**Do we need to have a code review?**
+**Who should do the code review?**
+**Do we need documentation?**
+
+Area: Testing
+
+**Do we need to test this feature?**
+**What kind of tests do we need to run?**
+**What exactly should be automated in the tests?**
+**Can we leave any specific bugs?**
+
+
+Area: Continuous Integration/Deployment
+
+**Do we need to validate changes by creating a build and running automated tests?**
+**Do we need to run static code analysis?**
+**Do we need to deploy this feature to certain environments?**
+
