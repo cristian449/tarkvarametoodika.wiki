@@ -15,7 +15,7 @@ Feature-driven development (FDD) is an iterative and incremental software develo
 * Reduction in risks is observed as whole model and design is build in smaller segments.
 * FDD provides greater accuracy in cost estimation of the project due to feature segmentation.
 
-* Disadvantages of FDD
+#  Disadvantages of FDD
 * This agile practice is not good for smaller projects.
 * There is high dependency on lead programmers, designers and mentors.
 * There is lack of documentation which can create an issue afterwards.
