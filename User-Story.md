@@ -44,20 +44,33 @@ User stories are from a user perspective. So when user stories are written, user
 
 # Advantages of using User Stories in Agile Software Development:
 User stories help to keep the focus on the user’s needs and expectations, which leads to better customer satisfaction.
+
 User stories are easy to understand and can be created quickly, which speeds up the requirements gathering process.
+
 User stories are flexible and can be refined and modified easily as requirements change.
+
 User stories are independent, which makes it easier to prioritize and plan the work.
+
 User stories are small and manageable, which makes it easier to estimate effort and track progress.
+
 User stories promote collaboration between stakeholders, which leads to better communication and understanding.
+
 User stories help to reduce scope creep and feature bloat, as they focus on the essential needs of the user.
+
 User stories encourage a customer-focused mindset, as they keep the team focused on delivering value to the user.
+
 
 
 # Disadvantages of using User Stories in Agile Software Development:
 User stories may not provide enough detail or clarity to fully capture the requirements.
+
 User stories may not be sufficient for complex or large-scale projects.
+
 User stories may be subjective and influenced by the biases of the stakeholders.
+
 User stories may not capture all of the requirements, which can lead to gaps in the software.
+
 User stories may not be suitable for projects with a high degree of technical complexity.
-User stories may not capture non-functional requirements, such as performance, scalability, or security, which are critical to the success of the 
+
+User stories may not capture non-functional requirements, such as performance, scalability, or security, which are critical to the success of the software
 
