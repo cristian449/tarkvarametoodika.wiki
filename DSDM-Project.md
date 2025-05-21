@@ -25,7 +25,7 @@ Kontakt info (telefon, gmail, asukoht)
 Form mis laseb kirjutada otse 
 kaart
 
-**Relvaleht **
+**Relvaleht**
 On näha erinevaid relvi, nende pilti, tüüpi ja teist lisa infot
 
              
