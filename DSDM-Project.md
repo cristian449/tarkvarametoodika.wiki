@@ -33,6 +33,9 @@ On näha erinevaid relvi, nende pilti, tüüpi ja teist lisa infot
 Leht kus on näha erinevaid laskmispakette ja informatsiooni nende kohta, mis relvi sisaldab, maksumus, mitu lasku iga relvaga jne
 kui vajutada mingi paketti peale viib see edasi broneerimis formi.
 
+**broneerimis form**
+Sisestad nime, panga andmed, vanus, e-mail, telefon isikuandmed
+
 
 
 
@@ -48,16 +51,26 @@ Aeg: project peab valmima 2 nädala jooksul
 **MoSCoW**
 
 Must have:
+Koduleht (Lihtne kontaktinfo, into lasketiiru kohta, pildid)
+Kontaktleht (Kaart, kontakt form et otse kiri saata)
+Relvaleht (info relvade kohta, kuul, tüüp jne)
+pakettileht (Info mis relvad pakketis on, mis pakketi hind on, mitu kuuli mis relvada jne, kuid vajutad ühe pakketi peale viib eadasi broneerimis formi)
+
 
 
 Should have:
+tagasiside form
 
 
 Could have:
+Sotsiaalmeedia lingid
+Videod äkki?
+broneerimise formile valida spetsiifiline instructor?
 
 
 Wont have:
-
+Mitmekeelsus
+Ise enda relva kaasa võtmise variant
    
 ## 3. Iteratiivne arendus (evolutionary development)
 
