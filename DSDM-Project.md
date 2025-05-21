@@ -42,27 +42,22 @@ kui vajutada mingi paketti peale viib see edasi broneerimis formi.
 Aeg: project peab valmima 2 nädala jooksul
 
 
-**Ressurssid: **
+**Ressurssid:**
 üks arendaja   
 
 **MoSCoW**
+
 Must have:
- avaleht
- kontaktileht kaaridga
- mobiil vaade
- uudiste sektsioon
+
 
 Should have:
- foto galerii
- tagasiside form
+
 
 Could have:
- uudiskirja tellimine
- Sotsiallmeedia lingid
+
 
 Wont have:
- E-kooli või stuudiomo integreerimine
- Mitmekeelne sisu
+
    
 ## 3. Iteratiivne arendus (evolutionary development)
 
