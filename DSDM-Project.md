@@ -59,18 +59,18 @@ Must have:
 
 
 Should have:
-tagasiside form
+* tagasiside form
 
 
 Could have:
-Sotsiaalmeedia lingid
-Videod äkki?
-broneerimise formile valida spetsiifiline instructor?
+* Sotsiaalmeedia lingid
+* Videod äkki?
+* broneerimise formile valida spetsiifiline instructor?
 
 
 Wont have:
-Mitmekeelsus
-Ise enda relva kaasa võtmise variant
+* Mitmekeelsus
+* Ise enda relva kaasa võtmise variant
    
 ## 3. Iteratiivne arendus (evolutionary development)
 
