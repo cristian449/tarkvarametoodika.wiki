@@ -51,10 +51,10 @@ Aeg: project peab valmima 2 nädala jooksul
 ### **MoSCoW**
 
 Must have:
-Koduleht (Lihtne kontaktinfo, into lasketiiru kohta, pildid)
-Kontaktleht (Kaart, kontakt form et otse kiri saata)
-Relvaleht (info relvade kohta, kuul, tüüp jne)
-pakettileht (Info mis relvad pakketis on, mis pakketi hind on, mitu kuuli mis relvada jne, kuid vajutad ühe pakketi peale viib eadasi broneerimis formi)
+* Koduleht (Lihtne kontaktinfo, into lasketiiru kohta, pildid)
+* Kontaktleht (Kaart, kontakt form et otse kiri saata)
+* Relvaleht (info relvade kohta, kuul, tüüp jne)
+* pakettileht (Info mis relvad pakketis on, mis pakketi hind on, mitu kuuli mis relvada jne, kuid vajutad ühe pakketi peale viib eadasi broneerimis formi)
 
 
 
