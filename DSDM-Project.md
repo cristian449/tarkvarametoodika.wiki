@@ -3,7 +3,7 @@ DOC
 ## 1. Pre-Project (Eelproject) 
  Eemärk: Luua kasutaja sõbralik lasketiiru sait
 
-inimene saab odavamalt käia lasketiirus, suurendada lasketiiru nähtavaust internetis ja üldiselt, et konkureerida, lihtne silmapaistev kujundus ja kasutajasõbralikkus
+Inimene saab odavamalt käia lasketiirus, suurendada lasketiiru nähtavust internetis ja konkurentsivõimet. Kujundus peab olema lihtne, silmapaistev ja kasutajasõbralik
 
 **Kirjeldus**
 
@@ -14,27 +14,34 @@ veebileht koduleht, broneerimis form, kontakinfo koos asukoht kaaridga ja form k
 ##  2.  Alus (Foundation)
 
 **avaleht**
-Informatsioon lasketiiru kohta (insturktorid, relvavalik, kogemus jne)
-lihtne kontakt info (Telefon, asukoht, email)
-Meist info
-Pildid lasketiirust 
-instructorite pilt
+* Info lasketiiru kohta (instruktorid, relvavalik, kogemus)
+* Lihtne kontaktinfo (telefon, asukoht, email)
+* "Meist" sektsioon
+* Pildid lasketiirust ja instruktoritest
               
 **kontaktinfo leht**
-Kontakt info (telefon, gmail, asukoht)
-Form mis laseb kirjutada otse 
-kaart
+* Kontakt info (telefon, gmail, asukoht)
+* Form mis laseb kirjutada otse 
+* kaart
 
 **Relvaleht**
-On näha erinevaid relvi, nende pilti, tüüpi ja teist lisa infot
+* On näha erinevaid relvi, nende pilti, tüüpi ja teist lisa infot
 
              
 **pakketileht**
-Leht kus on näha erinevaid laskmispakette ja informatsiooni nende kohta, mis relvi sisaldab, maksumus, mitu lasku iga relvaga jne
-kui vajutada mingi paketti peale viib see edasi broneerimis formi.
+Erinevad laskmispaketid ja nende info (Sisaldavad relvi, Hind, Mitu lasku iga relvaga)
+
+Paketile vajutades suunatakse broneerimisvormi
 
 **broneerimis form**
-Sisestad nime, panga andmed, vanus, e-mail, telefon isikuandmed
+Sisend:
+
+* Nimi
+* Pangaandmed
+* Vanus
+* E-mail
+* Telefon
+* Isikuandmed
 
 
 
@@ -73,5 +80,8 @@ Wont have:
 * Ise enda relva kaasa võtmise variant
    
 ## 3. Iteratiivne arendus (evolutionary development)
+Arendus toimub faaside kaupa, alustades "must have" funktsionaalsusega.
+
+Iga funktsioon testitakse ja viiakse tööle eraldi, enne uue lisamist.
 
 ## 4. Käivitamine (Deployment)
