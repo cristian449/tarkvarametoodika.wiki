@@ -48,7 +48,7 @@ Aeg: project peab valmima 2 nädala jooksul
 **Ressurssid:**
 üks arendaja   
 
-**MoSCoW**
+### **MoSCoW**
 
 Must have:
 Koduleht (Lihtne kontaktinfo, into lasketiiru kohta, pildid)
