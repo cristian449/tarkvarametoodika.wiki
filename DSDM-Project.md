@@ -1,0 +1,67 @@
+DOC
+
+## 1. Pre-Project (Eelproject) 
+ Eemärk: Luua kasutaja sõbralik lasketiiru sait
+
+inimene saab odavamalt käia lasketiirus, suurendada lasketiiru nähtavaust internetis ja üldiselt, et konkureerida, lihtne silmapaistev kujundus ja kasutajasõbralikkus
+
+**Kirjeldus**
+
+Kirjeldus:
+veebileht koduleht, broneerimis form, kontakinfo koos asukoht kaaridga ja form kus on võimalik kirjutda otse, Relvavalikleht (on näha erinevaid relvi, nende info jne) ja pakketileht kus on näha erinevaid pakette
+
+
+##  2.  Alus (Foundation)
+
+                avaleht
+Informatsioon lasketiiru kohta (insturktorid, relvavalik, kogemus jne)
+lihtne kontakt info (Telefon, asukoht, email)
+Meist info
+Pildid lasketiirust 
+instructorite pilt
+              
+               kontaktinfo leht
+Kontakt info (telefon, gmail, asukoht)
+Form mis laseb kirjutada otse 
+kaart
+
+              Relvaleht 
+On näha erinevaid relvi, nende pilti, tüüpi ja teist lisa infot
+
+             
+              pakketileht
+Leht kus on näha erinevaid laskmispakette ja informatsiooni nende kohta, mis relvi sisaldab, maksumus, mitu lasku iga relvaga jne
+
+
+
+
+
+
+
+Piirangud: Aeg: project peab valmima 2 nädala jooksul
+
+
+Ressursi: üks arendaja   
+
+MoSCoW
+Must have:
+ avaleht
+ kontaktileht kaaridga
+ mobiil vaade
+ uudiste sektsioon
+
+Should have:
+ foto galerii
+ tagasiside form
+
+Could have:
+ uudiskirja tellimine
+ Sotsiallmeedia lingid
+
+Wont have:
+ E-kooli või stuudiomo integreerimine
+ Mitmekeelne sisu
+   
+## 3. Iteratiivne arendus (evolutionary development)
+
+## 4. Käivitamine (Deployment)
