@@ -31,19 +31,21 @@ On näha erinevaid relvi, nende pilti, tüüpi ja teist lisa infot
              
 **pakketileht**
 Leht kus on näha erinevaid laskmispakette ja informatsiooni nende kohta, mis relvi sisaldab, maksumus, mitu lasku iga relvaga jne
+kui vajutada mingi paketti peale viib see edasi broneerimis formi.
 
 
 
 
 
+**Piirangud:**
+
+Aeg: project peab valmima 2 nädala jooksul
 
 
-Piirangud: Aeg: project peab valmima 2 nädala jooksul
+**Ressurssid: **
+üks arendaja   
 
-
-Ressursi: üks arendaja   
-
-MoSCoW
+**MoSCoW**
 Must have:
  avaleht
  kontaktileht kaaridga
