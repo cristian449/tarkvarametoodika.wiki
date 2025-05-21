@@ -13,23 +13,23 @@ veebileht koduleht, broneerimis form, kontakinfo koos asukoht kaaridga ja form k
 
 ##  2.  Alus (Foundation)
 
-             **avaleht**
+**avaleht**
 Informatsioon lasketiiru kohta (insturktorid, relvavalik, kogemus jne)
 lihtne kontakt info (Telefon, asukoht, email)
 Meist info
 Pildid lasketiirust 
 instructorite pilt
               
-               **kontaktinfo leht**
+**kontaktinfo leht**
 Kontakt info (telefon, gmail, asukoht)
 Form mis laseb kirjutada otse 
 kaart
 
-              **Relvaleht **
+**Relvaleht **
 On näha erinevaid relvi, nende pilti, tüüpi ja teist lisa infot
 
              
-              **pakketileht**
+**pakketileht**
 Leht kus on näha erinevaid laskmispakette ja informatsiooni nende kohta, mis relvi sisaldab, maksumus, mitu lasku iga relvaga jne
 
 
