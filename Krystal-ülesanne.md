@@ -100,7 +100,7 @@ Arhitektuuri paika panemine
 
 Praktikantide koolitus
 
-**Iteratsioon 2** – Põhifunktsionaalsus (4 nädalat)
+### **Iteratsioon 2** – Põhifunktsionaalsus (4 nädalat)
 
 Õpetaja konto loomine
 
@@ -108,7 +108,7 @@ Praktikantide koolitus
 
 Mobiili prototüüp
 
-**Iteratsioon 3** – Täiendavad funktsioonid (5 nädalat)
+### **Iteratsioon 3** – Täiendavad funktsioonid (5 nädalat)
 
 Õpilaste jälgimissüsteem
 
@@ -116,7 +116,7 @@ Veebiplatvormi põhivaade
 
 Andmehaldus backendis
 
-**Iteratsioon 4** – Viimistlus ja testimine (3 nädalat)
+### **Iteratsioon 4** – Viimistlus ja testimine (3 nädalat)
 
 UI parandused
 
@@ -124,7 +124,7 @@ Kasutajatestimine
 
 Dokumentatsioon ja analüüs
 
-**Iteratsioon 5** – Esitlus ja parandusfaas (1 nädal)
+### **Iteratsioon 5** – Esitlus ja parandusfaas (1 nädal)
 
 Kliendikohtumine
 
