@@ -63,14 +63,17 @@ Järgmised on 3 suurimat riski Crystali rakendamisel selles projektis:
 
 1. Kommunikatsioonikatkestus
 Oht: Kuna toimub kaugtöö on selle puhul lihtne ära kaduda ehk info ei liigu, inimesed ei vasta ja kogu projekt selle tõttu jää seisma.
+
 Lahendus: Kasutada päevast stand upi, selgeid vastutusvaldkondi ja meeldetuletus botte, mis tuletavad meelde, kui ülesanded jäävad venima. Iganädalased kokkuvõtted kogu tiimile aitavad hoida nähtavust.
 
 2. Rollide ebamäärasus
 Oht: Ehk liikmed ei tea mis roll neil on eriti algajad tiimiliikmed ei pruugi teada, mida neilt oodatakse.
+
 Lahendus: Anda kirjalikud rollikirjeldused igale tiimiliikmele, võiks olla ka regulaarsed üks ühele vestlused ning igal iteratsioonil tööjaotuse selge fikseerimine nagu näiteks Trellos või Jiras.
 
 3. Praktikantide aeglane kohanemine
 Oht: Oht on et ilma toeta võivad Praktikantid jääda passiivseks ehk ei tee midagi või hoopis vastupidi teha väga palju vigu ja kõige halvemalt ei õppi nad sellest mitte midagi.
+
 Lahendus: Luua mentorlusprogramm, kasutada paarisprogrammeerimist ja anda praktikantidele väiksemad, kuid reaalsed ülesanded koos pideva tagasisidega et olla kindel et nad õpivad ka midagi sellest.
 
 ## Ajakava ja iteratsioonide plaan (150–200 sõna):
@@ -83,7 +86,7 @@ Koosta neljakuuline plaan:
 - Kuidas toimub tagasiside kogumine?
 
 
-### **Ajakava**
+### **Ajakava:**
 
 Projektiperiood: 16 nädalat
 Iteratsioonide arv: 4 põhietappi + 1 sulgemisfaas
