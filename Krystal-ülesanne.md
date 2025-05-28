@@ -92,7 +92,7 @@ Projektiperiood: 16 nädalat
 Iteratsioonide arv: 4 põhietappi + 1 sulgemisfaas
 Iteratsiooni pikkus: 3–5 nädalat
 
-**Iteratsioon 1** – Planeerimine ja disain (~3 nädalat)
+### **Iteratsioon 1** – Planeerimine ja disain (~3 nädalat)
 
 UX/UI disainid ja selle nõustumine
 
