@@ -28,3 +28,16 @@ Iga alateema kohta kirjuta **vähemalt 70 sõna**:
     
 **Pidev õppimine meeskonnas (nt praktikandid)**
     
+
+
+## Millised on 3 suurimat riski Crystal’i rakendamisel selles kontekstis ja kuidas neid vähendada?
+
+
+## Ajakava ja iteratsioonide plaan (150–200 sõna):
+
+Koosta neljakuuline plaan:
+
+- Mitu iteratsiooni on?
+- Kui pikk on üks iteratsioon?
+- Mida igas etapis saavutatakse?
+- Kuidas toimub tagasiside kogumine?
