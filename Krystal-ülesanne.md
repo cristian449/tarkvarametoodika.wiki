@@ -93,6 +93,7 @@ Iteratsioonide arv: 4 põhietappi + 1 sulgemisfaas
 Iteratsiooni pikkus: 3–5 nädalat
 
 **Iteratsioon 1** – Planeerimine ja disain (~3 nädalat)
+
 UX/UI disainid ja selle nõustumine
 
 Arhitektuuri paika panemine
@@ -100,6 +101,7 @@ Arhitektuuri paika panemine
 Praktikantide koolitus
 
 **Iteratsioon 2** – Põhifunktsionaalsus (4 nädalat)
+
 Õpetaja konto loomine
 
 Õppematerjalide jagamise moodul
@@ -107,6 +109,7 @@ Praktikantide koolitus
 Mobiili prototüüp
 
 **Iteratsioon 3** – Täiendavad funktsioonid (5 nädalat)
+
 Õpilaste jälgimissüsteem
 
 Veebiplatvormi põhivaade
@@ -114,6 +117,7 @@ Veebiplatvormi põhivaade
 Andmehaldus backendis
 
 **Iteratsioon 4** – Viimistlus ja testimine (3 nädalat)
+
 UI parandused
 
 Kasutajatestimine
@@ -121,6 +125,7 @@ Kasutajatestimine
 Dokumentatsioon ja analüüs
 
 **Iteratsioon 5** – Esitlus ja parandusfaas (1 nädal)
+
 Kliendikohtumine
 
 Parandused MVP-l
