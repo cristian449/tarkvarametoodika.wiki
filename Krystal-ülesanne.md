@@ -88,9 +88,11 @@ Koosta neljakuuline plaan:
 
 ### **Ajakava:**
 
-Projektiperiood: 16 nädalat
-Iteratsioonide arv: 4 põhietappi + 1 sulgemisfaas
-Iteratsiooni pikkus: 3–5 nädalat
+Projektiperiood on 16 nädalat
+
+Iteratsioonide arv: 4 põhietappi + lisaks sellele ka 1 sulgemisfaas
+
+Iga iteratsiooni pikkus peab olema ajavahemikus 3–5 nädalat
 
 ### **Iteratsioon 1** – Planeerimine ja disain (~3 nädalat)
 
