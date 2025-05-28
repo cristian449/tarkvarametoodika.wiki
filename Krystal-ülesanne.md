@@ -134,7 +134,31 @@ Parandused MVP-l
 
 Lõplik üleandmine
 
-**Tagasiside:**
+### **Tagasiside:**
 
 Iga iteratsiooni lõpus toimuvad demod ja retrospektiivid
 ja kliendilt kogutakse tagasiside kord nädalas ning seda dokumenteeritakse ja analüüsitakse
+
+
+## **Tööjaotus ja rollid meeskonnas (tabelina):**
+
+Koosta tabel meeskonnaliikmete rollidest ja ülesannetest projekti kontekstis:
+
+### Tööjaotus ja rollid meeskonnas **Tabel**
+
+<img width="437" alt="image" src="https://github.com/user-attachments/assets/fac7f78c-51bf-4776-8c30-0e0c741645bc" />
+
+
+### Väärtustabel
+
+<img width="361" alt="image" src="https://github.com/user-attachments/assets/840c284f-f6e1-4c16-af1c-086f5da3159b" />
+
+
+
+### Crystal-Meetodi visuaalne skeem
+
+https://www.canva.com/design/DAGouyUaEMk/XHEYuQYg7zl3TpmPDKTM3Q/edit?utm_content=DAGouyUaEMk&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
+
+
+
+
